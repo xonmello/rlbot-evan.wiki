@@ -4,7 +4,7 @@ In order to use the bot with rust installed, you need to download/install a few 
 2. [Visual Studio Build Tools](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=16)
 3. [Rust](https://win.rustup.rs/)
 4. [Rocket League](https://store.steampowered.com/app/252950/Rocket_League/)
-5. [A copy of this repository](https://github.com/xonmello/rlbot-evan/archive/master.zip)
+5. [A current copy of this repository](https://github.com/xonmello/rlbot-evan/archive/master.zip) or [latest release](https://github.com/xonmello/rlbot-evan/releases)
 
 After installing steps 1-4 and downloading this repository, simply run `run.bat` in the main directory and the bot will start up.
 
