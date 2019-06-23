@@ -7,3 +7,5 @@ In order to use the bot with rust installed, you need to download/install a few 
 5. [A copy of this repository](https://github.com/xonmello/rlbot-evan/archive/master.zip)
 
 After installing steps 1-4 and downloading this repository, simply run `run.bat` in the main directory and the bot will start up.
+
+Note: It is recommended you use the [latest release](https://github.com/xonmello/rlbot-evan/releases) of the code in case there is a code-breaking bug. Major bugs are less common in release versions of the code.
